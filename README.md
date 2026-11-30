@@ -100,8 +100,7 @@ Run PHP syntax checks from PowerShell in the project directory:
 Get-ChildItem -Recurse -Filter *.php | ForEach-Object { & C:\xampp\php\php.exe -l $_.FullName }
 ```
 
-Manual cases and expected outcomes are in [`TEST_PLAN.md`](TEST_PLAN.md). Record the actual result and evidence (browser response, database row count, or screenshot) in its Result column during a local run. A successful PHP lint confirms syntax only; it does not replace the database-backed and browser tests.
-
+Manual cases and expected outcomes are in [`TEST_PLAN.md`](TEST_PLAN.md). 
 ### Evidence status
 
 | Check | Expected evidence | Result |
