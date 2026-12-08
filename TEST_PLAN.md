@@ -5,7 +5,7 @@ Run with Apache and MySQL active, the schema and seed imported, and the applicat
 | ID | Type | Preconditions and action | Expected result | Evidence / result |
 | --- | --- | --- | --- | --- |
 | T01 | Happy | Sign in with the seeded admin username and password. | Redirect to dashboard; admin navigation includes Users. | Passed: local HTTP smoke test redirected to dashboard |
-| T02 | Failure | Submit a wrong password. | Stay on sign-in form with a generic error; no session is created. | Record message and session state; passed |
+| T02 | Failure | Submit a wrong password. | Stay on sign-in form with a generic error; no session is created. | passed |
 | T03 | Happy | Register a new account with a valid unique username, email, and 10+ character password; then sign in. | Registration succeeds as `client`; password is stored as a hash; login works. |  passed |
 | T04 | Failure | Register with malformed email, short password, or duplicate username/email. | Form shows validation feedback; no duplicate or invalid user row is created. | passed |
 | T05 | Happy | As admin, create a photographer with valid name, phone, specialty, and rate. | Success message; exactly one row appears in the list. | Passed: local CRUD smoke test created and listed record |
