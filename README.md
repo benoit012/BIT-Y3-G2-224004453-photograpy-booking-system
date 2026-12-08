@@ -33,7 +33,6 @@ The normal HTML pages and forms still work without JavaScript. Gallery entries s
 
    Change or remove the demo account after setup. Registering through the sign-up page always creates a `client` account; only administrators can create or change administrator accounts.
 
-For an existing installation, run `database/migrate_booking_ownership.sql` once in phpMyAdmin before using the updated booking permissions. Existing bookings remain unassigned and are visible only to administrators until an administrator edits them and assigns an owner.
 
 No Composer or npm dependencies are required.
 
@@ -112,4 +111,4 @@ Manual cases and expected outcomes are in [`TEST_PLAN.md`](TEST_PLAN.md).
 | CSRF and API authentication | Invalid CSRF rejected; unauthenticated API returns 401 | Passed |
 | Validator smoke test | Valid photographer accepted; invalid booking fields rejected | Passed |
 | Schema and seed import | Four tables and seeded admin/sample rows visible in phpMyAdmin | Verify for a fresh local install |
-| Remaining browser and deployment plan | Results recorded in `TEST_PLAN.md` | Complete remaining cases in `TEST_PLAN.md`; Node.js is not installed for a separate JS syntax check |
+| Remaining browser and deployment plan | Results recorded in `TEST_PLAN.md` | Complete remaining cases in `TEST_PLAN.md`;  |
